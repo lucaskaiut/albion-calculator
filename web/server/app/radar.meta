@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/(routes)/layout,_N_T_/(routes)/radar/layout,_N_T_/(routes)/radar/page,_N_T_/radar"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/!KHJvdXRlcyk/radar/__PAGE__",
+    "/!KHJvdXRlcyk/radar",
+    "/!KHJvdXRlcyk",
+    "/_index",
+    "/_head"
+  ]
+}

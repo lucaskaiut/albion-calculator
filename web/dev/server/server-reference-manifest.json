@@ -1,0 +1,36 @@
+{
+  "node": {
+    "407de1e9c566847a3efec4208d0aecf04239328b84": {
+      "workers": {
+        "app/(routes)/calculator/page": {
+          "moduleId": "[project]/.next-internal/server/app/(routes)/calculator/page/actions.js { ACTIONS_MODULE0 => \"[project]/features/calculator/services/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "calculateRefiningAction",
+          "filename": "features/calculator/services/actions.ts"
+        }
+      },
+      "layer": {
+        "app/(routes)/calculator/page": "rsc"
+      },
+      "filename": "features/calculator/services/actions.ts",
+      "exportedName": "calculateRefiningAction"
+    },
+    "403c3a553b46acfadce110e68d9babe74fa2b80ab9": {
+      "workers": {
+        "app/(routes)/radar/page": {
+          "moduleId": "[project]/.next-internal/server/app/(routes)/radar/page/actions.js { ACTIONS_MODULE0 => \"[project]/features/radar/services/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "radarOpportunitiesAction",
+          "filename": "features/radar/services/actions.ts"
+        }
+      },
+      "layer": {
+        "app/(routes)/radar/page": "rsc"
+      },
+      "filename": "features/radar/services/actions.ts",
+      "exportedName": "radarOpportunitiesAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "aaZ3wjp/BhRH2/7yO5pI0NavPWUOlC2piOMbWqKiDcU="
+}

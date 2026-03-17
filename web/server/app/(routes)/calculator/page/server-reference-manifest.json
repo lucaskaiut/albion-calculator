@@ -1,0 +1,20 @@
+{
+  "node": {
+    "40fdda2eea3a124ac4ae2978b0f4de8e636823f6a2": {
+      "workers": {
+        "app/(routes)/calculator/page": {
+          "moduleId": 78020,
+          "async": false,
+          "exportedName": "calculateRefiningAction",
+          "filename": "features/calculator/services/actions.ts"
+        }
+      },
+      "layer": {
+        "app/(routes)/calculator/page": "rsc"
+      },
+      "exportedName": "calculateRefiningAction",
+      "filename": "features/calculator/services/actions.ts"
+    }
+  },
+  "edge": {}
+}

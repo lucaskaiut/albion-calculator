@@ -1,0 +1,20 @@
+{
+  "node": {
+    "40753267280a08be79ac68359306bc7c15a8b36e9a": {
+      "workers": {
+        "app/(routes)/radar/page": {
+          "moduleId": 52061,
+          "async": false,
+          "exportedName": "radarOpportunitiesAction",
+          "filename": "features/radar/services/actions.ts"
+        }
+      },
+      "layer": {
+        "app/(routes)/radar/page": "rsc"
+      },
+      "exportedName": "radarOpportunitiesAction",
+      "filename": "features/radar/services/actions.ts"
+    }
+  },
+  "edge": {}
+}

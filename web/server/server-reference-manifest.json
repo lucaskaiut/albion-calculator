@@ -1,0 +1,36 @@
+{
+  "node": {
+    "40fdda2eea3a124ac4ae2978b0f4de8e636823f6a2": {
+      "workers": {
+        "app/(routes)/calculator/page": {
+          "moduleId": 78020,
+          "async": false,
+          "exportedName": "calculateRefiningAction",
+          "filename": "features/calculator/services/actions.ts"
+        }
+      },
+      "layer": {
+        "app/(routes)/calculator/page": "rsc"
+      },
+      "filename": "features/calculator/services/actions.ts",
+      "exportedName": "calculateRefiningAction"
+    },
+    "40753267280a08be79ac68359306bc7c15a8b36e9a": {
+      "workers": {
+        "app/(routes)/radar/page": {
+          "moduleId": 52061,
+          "async": false,
+          "exportedName": "radarOpportunitiesAction",
+          "filename": "features/radar/services/actions.ts"
+        }
+      },
+      "layer": {
+        "app/(routes)/radar/page": "rsc"
+      },
+      "filename": "features/radar/services/actions.ts",
+      "exportedName": "radarOpportunitiesAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "/4gkjKPtUeW/50m0OnrSRDYl5iRzvOXY2WSyt5Mfk6o="
+}
